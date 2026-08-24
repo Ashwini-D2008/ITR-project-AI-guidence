@@ -1,0 +1,586 @@
+/* =========================================================
+   AI CAREER ASSISTANT - GLOBAL STYLE
+   ========================================================= */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* =========================================================
+   GLOBAL
+   ========================================================= */
+
+html,
+body,
+[class*="css"] {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* =========================================================
+   PAGE BACKGROUND - WHITE
+   ========================================================= */
+
+.stApp,
+.main,
+.block-container,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"] {
+    background-color: #080707 !important;
+}
+
+
+/* Main content spacing */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+
+/* =========================================================
+   HIDE STREAMLIT DEFAULT HEADER / FOOTER
+   ========================================================= */
+
+header {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+
+/* =========================================================
+   SIDEBAR
+   ========================================================= */
+
+section[data-testid="stSidebar"] {
+    background-color: #111827 !important;
+}
+
+section[data-testid="stSidebar"] * {
+    color: white !important;
+}
+
+
+/* Sidebar text */
+section[data-testid="stSidebar"] p {
+    color: #ffffff !important;
+}
+
+
+/* Sidebar navigation */
+section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] {
+    color: white !important;
+}
+
+
+/* =========================================================
+   HERO SECTION
+   ========================================================= */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #4f46e5
+    );
+
+    padding: 45px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    color: white;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+
+    margin-bottom: 30px;
+}
+
+
+.hero h1 {
+    color: white !important;
+
+    font-size: 48px;
+
+    font-weight: 700;
+
+    margin-bottom: 10px;
+}
+
+
+.hero p {
+    color: #f8fafc !important;
+
+    font-size: 22px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   CARDS
+   ========================================================= */
+
+.card {
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+    margin-bottom: 25px;
+
+    border: 1px solid #e5e7eb;
+}
+
+
+/* Card Headings */
+
+.card h1,
+.card h2,
+.card h3,
+.card h4,
+.card h5 {
+    color: #1e293b !important;
+
+    font-weight: 700;
+}
+
+
+/* Card Paragraph */
+
+.card p {
+    color: #475569 !important;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+}
+
+
+/* Card List */
+
+.card li {
+    color: #475569 !important;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   GLOBAL TEXT COLORS
+   ========================================================= */
+
+h1 {
+    color: #1e293b !important;
+
+    font-weight: 700;
+}
+
+
+h2 {
+    color: #1e293b !important;
+
+    font-weight: 700;
+}
+
+
+h3 {
+    color: #334155 !important;
+
+    font-weight: 600;
+}
+
+
+h4 {
+    color: #334155 !important;
+
+    font-weight: 600;
+}
+
+
+h5 {
+    color: #334155 !important;
+
+    font-weight: 600;
+}
+
+
+p {
+    color: #475569 !important;
+}
+
+
+li {
+    color: #475569 !important;
+}
+
+
+/* =========================================================
+   METRICS
+   ========================================================= */
+
+[data-testid="metric-container"] {
+    background: #ffffff !important;
+
+    border-radius: 18px;
+
+    padding: 20px;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+
+    border: 1px solid #e5e7eb;
+}
+
+
+[data-testid="metric-container"] label {
+    color: #64748b !important;
+
+    font-size: 15px;
+}
+
+
+[data-testid="metric-container"] div {
+    color: #2563eb !important;
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.stButton > button {
+    background: #2563eb !important;
+
+    color: white !important;
+
+    border: none;
+
+    border-radius: 12px;
+
+    padding: 12px 20px;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.20);
+}
+
+
+.stButton > button:hover {
+    background: #1d4ed8 !important;
+
+    color: white !important;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 7px 18px rgba(37, 99, 235, 0.30);
+}
+
+
+/* =========================================================
+   DOWNLOAD BUTTON
+   ========================================================= */
+
+.stDownloadButton > button {
+    background: #16a34a !important;
+
+    color: white !important;
+
+    border: none;
+
+    border-radius: 12px;
+
+    padding: 12px 20px;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+
+.stDownloadButton > button:hover {
+    background: #15803d !important;
+
+    color: white !important;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   INPUT BOX
+   ========================================================= */
+
+input {
+    border-radius: 10px !important;
+
+    border: 1px solid #cbd5e1 !important;
+
+    background: #ffffff !important;
+
+    color: #1e293b !important;
+}
+
+
+input:focus {
+    border-color: #2563eb !important;
+
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15) !important;
+}
+
+
+/* =========================================================
+   TEXT AREA
+   ========================================================= */
+
+textarea {
+    border-radius: 10px !important;
+
+    border: 1px solid #cbd5e1 !important;
+
+    background: #ffffff !important;
+
+    color: #1e293b !important;
+}
+
+
+textarea:focus {
+    border-color: #2563eb !important;
+
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15) !important;
+}
+
+
+/* =========================================================
+   SELECT BOX
+   ========================================================= */
+
+[data-baseweb="select"] {
+    border-radius: 10px !important;
+
+    background: #ffffff !important;
+}
+
+
+[data-baseweb="select"] > div {
+    border-radius: 10px !important;
+
+    background: #ffffff !important;
+}
+
+
+/* Selectbox text */
+[data-baseweb="select"] * {
+    color: #1e293b !important;
+}
+
+
+/* =========================================================
+   FILE UPLOADER
+   ========================================================= */
+
+[data-testid="stFileUploader"] {
+    background: #ffffff !important;
+
+    border-radius: 15px;
+
+    padding: 10px;
+
+    border: 1px solid #e2e8f0;
+}
+
+
+/* =========================================================
+   DATA TABLE
+   ========================================================= */
+
+[data-testid="stDataFrame"] {
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    border: 1px solid #e2e8f0;
+}
+
+
+/* =========================================================
+   SUCCESS MESSAGE
+   ========================================================= */
+
+[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+
+
+/* =========================================================
+   EXPANDER
+   ========================================================= */
+
+.streamlit-expanderHeader {
+    color: #1e293b !important;
+
+    font-weight: 600;
+
+    border-radius: 10px;
+}
+
+
+[data-testid="stExpander"] {
+    background: #ffffff !important;
+
+    border-radius: 12px;
+
+    border: 1px solid #e2e8f0;
+}
+
+
+/* =========================================================
+   INFO / SUCCESS / WARNING
+   ========================================================= */
+
+.stSuccess {
+    border-radius: 12px;
+}
+
+
+.stInfo {
+    border-radius: 12px;
+}
+
+
+.stWarning {
+    border-radius: 12px;
+}
+
+
+.stError {
+    border-radius: 12px;
+}
+
+
+/* =========================================================
+   PROGRESS BAR
+   ========================================================= */
+
+[data-testid="stProgressBar"] {
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   RADIO BUTTON
+   ========================================================= */
+
+[data-testid="stRadio"] label {
+    color: #334155 !important;
+}
+
+
+/* =========================================================
+   CHECKBOX
+   ========================================================= */
+
+[data-testid="stCheckbox"] label {
+    color: #334155 !important;
+}
+
+
+/* =========================================================
+   SLIDER
+   ========================================================= */
+
+[data-testid="stSlider"] {
+    color: #2563eb !important;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.footer {
+    text-align: center;
+
+    color: #64748b !important;
+
+    margin-top: 40px;
+
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   DIVIDER
+   ========================================================= */
+
+hr {
+    border: none;
+
+    border-top: 1px solid #e2e8f0;
+
+    margin: 25px 0;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+
+::-webkit-scrollbar-thumb {
+    background: #2563eb;
+
+    border-radius: 20px;
+}
+
+
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+
+/* =========================================================
+   RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 30px 20px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .stButton > button {
+        font-size: 16px;
+    }
+}
