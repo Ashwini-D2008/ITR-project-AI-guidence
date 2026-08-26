@@ -357,10 +357,6 @@ Artificial Intelligence and Machine Learning.
 </p>
 
 <p>
-❤️ Developed by <b>Keras Che Kalakar</b>
-</p>
-
-<p>
 © 2026 All Rights Reserved
 </p>
 
